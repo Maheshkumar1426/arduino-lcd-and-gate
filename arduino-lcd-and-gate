@@ -1,0 +1,26 @@
+#include <LiquidCrystal.h>
+const int rs = 8, en = 9, d4 = 10, d5 = 11, d6 = 12, d7 = 13;
+LiquidCrystal lcd(rs, en, d4, d5, d6, d7);
+
+void setup() {
+  pinMode(2,INPUT);
+  pinMode(3,INPUT);
+  
+    lcd.begin(16, 2);
+    lcd.clear();
+     lcd.setCursor(0, 0);
+     
+}
+
+void loop() {
+  if(digitalRead(2) && digitalRead(3)){
+    lcd.print("1");
+ 
+
+  }
+  else{
+       lcd.print("0");
+
+
+  }
+}
